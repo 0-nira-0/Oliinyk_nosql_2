@@ -1,0 +1,100 @@
+BM25-індекс побудовано для 10000 документів (title + abstract)
+Статей з автором LeCun у вибірці: 0
+Документів BM25-корпусу з токеном 'yann': 0, з токеном 'lecun': 0
+
+====================================================================================================
+Запит: "BERT fine-tuning"  (релевантність для таблиці: згадує модель сімейства BERT)
+  BM25 top-5:
+    1. [17.004] You Only Compress Once: Towards Effective and Elastic BERT Compression via  (cs.CL, 2021)
+    2. [16.874] Exploiting Sentence-Level Representations for Passage Ranking (cs.IR, 2021)
+    3. [15.653] LegalTurk Optimized BERT for Multi-Label Text Classification and NER (cs.CL, 2024)
+    4. [11.828] A Multi-Layered Large Language Model Framework for Disease Prediction (cs.CL, 2025)
+    5. [11.348] When BERT Plays the Lottery, All Tickets Are Winning (cs.CL, 2020)
+  Векторний (Pinecone) top-5:
+    1. [0.9332] Mastering Zero-Shot Interactions in Cooperative and Competitive Simultaneou (cs.AI, 2024)
+    2. [0.9311] Mastering Strategy Card Game (Hearthstone) with Improved Techniques (cs.LG, 2023)
+    3. [0.9300] Operator-on-F complements value-equivalence: a planning-time diagnostic for (cs.LG, 2026)
+    4. [0.9298] Bayesian Generational Population-Based Training (cs.LG, 2022)
+    5. [0.9292] When BERT Plays the Lottery, All Tickets Are Winning (cs.CL, 2020)
+  Гібридний RRF (k=60) top-5:
+    1. [RRF 0.03077] BM25 #5, вектор #5 | When BERT Plays the Lottery, All Tickets Are Winning (cs.CL, 2020)
+    2. [RRF 0.01639] BM25 #1, вектор — | You Only Compress Once: Towards Effective and Elastic BERT Compression via  (cs.CL, 2021)
+    3. [RRF 0.01639] BM25 —, вектор #1 | Mastering Zero-Shot Interactions in Cooperative and Competitive Simultaneou (cs.AI, 2024)
+    4. [RRF 0.01613] BM25 #2, вектор — | Exploiting Sentence-Level Representations for Passage Ranking (cs.IR, 2021)
+    5. [RRF 0.01613] BM25 —, вектор #2 | Mastering Strategy Card Game (Hearthstone) with Improved Techniques (cs.LG, 2023)
+  У гібридному top-5, але не в top-5 жодного окремого методу: 0
+  Спільних документів у top-10 BM25 і векторного: 1
+  RRF k=1 top-5:
+    1. [RRF 0.5000] BM25 #1, вектор — | You Only Compress Once: Towards Effective and Elastic BERT Compression via  (cs.CL, 2021)
+    2. [RRF 0.5000] BM25 —, вектор #1 | Mastering Zero-Shot Interactions in Cooperative and Competitive Simultaneou (cs.AI, 2024)
+    3. [RRF 0.3333] BM25 #2, вектор — | Exploiting Sentence-Level Representations for Passage Ranking (cs.IR, 2021)
+    4. [RRF 0.3333] BM25 #5, вектор #5 | When BERT Plays the Lottery, All Tickets Are Winning (cs.CL, 2020)
+    5. [RRF 0.3333] BM25 —, вектор #2 | Mastering Strategy Card Game (Hearthstone) with Improved Techniques (cs.LG, 2023)
+  k=1 vs k=60: однаковий порядок top-5: False, спільних документів: 5/5
+
+====================================================================================================
+Запит: "Yann LeCun convolutional networks"  (релевантність для таблиці: про згорткові мережі (convolutional))
+  BM25 top-5:
+    1. [10.360] Cylindrical Convolutional Networks for Joint Object Detection and Viewpoint (cs.CV, 2020)
+    2. [9.759] Seeing Convolution Through the Eyes of Finite Transformation Semigroup Theo (cs.LG, 2019)
+    3. [8.841] Sparse Diffusion-Convolutional Neural Networks (cs.LG, 2017)
+    4. [8.825] Complex Network Classification with Convolutional Neural Network (cs.CV, 2018)
+    5. [8.802] Graph Convolutional Neural Networks via Scattering (cs.IT, 2018)
+  Векторний (Pinecone) top-5:
+    1. [0.9440] CNN-JEPA: Self-Supervised Pretraining Convolutional Neural Networks Using J (cs.CV, 2024)
+    2. [0.9432] Scalable Neural Network Kernels (cs.LG, 2023)
+    3. [0.9410] TensorLayer: A Versatile Library for Efficient Deep Learning Development (cs.LG, 2017)
+    4. [0.9402] A Survey on State-of-the-art Deep Learning Applications and Challenges (cs.LG, 2024)
+    5. [0.9391] Local Control Networks (LCNs): Optimizing Flexibility in Neural Network Dat (cs.LG, 2025)
+  Гібридний RRF (k=60) top-5:
+    1. [RRF 0.03089] BM25 #9, вектор #1 | CNN-JEPA: Self-Supervised Pretraining Convolutional Neural Networks Using J (cs.CV, 2024)
+    2. [RRF 0.01639] BM25 #1, вектор — | Cylindrical Convolutional Networks for Joint Object Detection and Viewpoint (cs.CV, 2020)
+    3. [RRF 0.01613] BM25 #2, вектор — | Seeing Convolution Through the Eyes of Finite Transformation Semigroup Theo (cs.LG, 2019)
+    4. [RRF 0.01613] BM25 —, вектор #2 | Scalable Neural Network Kernels (cs.LG, 2023)
+    5. [RRF 0.01587] BM25 #3, вектор — | Sparse Diffusion-Convolutional Neural Networks (cs.LG, 2017)
+  У гібридному top-5, але не в top-5 жодного окремого методу: 0
+  Спільних документів у top-10 BM25 і векторного: 1
+  RRF k=1 top-5:
+    1. [RRF 0.6000] BM25 #9, вектор #1 | CNN-JEPA: Self-Supervised Pretraining Convolutional Neural Networks Using J (cs.CV, 2024)
+    2. [RRF 0.5000] BM25 #1, вектор — | Cylindrical Convolutional Networks for Joint Object Detection and Viewpoint (cs.CV, 2020)
+    3. [RRF 0.3333] BM25 #2, вектор — | Seeing Convolution Through the Eyes of Finite Transformation Semigroup Theo (cs.LG, 2019)
+    4. [RRF 0.3333] BM25 —, вектор #2 | Scalable Neural Network Kernels (cs.LG, 2023)
+    5. [RRF 0.2500] BM25 #3, вектор — | Sparse Diffusion-Convolutional Neural Networks (cs.LG, 2017)
+  k=1 vs k=60: однаковий порядок top-5: True, спільних документів: 5/5
+
+====================================================================================================
+Запит: "making computers understand human emotions from text"  (релевантність для таблиці: про емоції / сентимент / афект)
+  BM25 top-5:
+    1. [18.313] Towards Empathetic Human-Robot Interactions (cs.CL, 2016)
+    2. [17.664] CPED: A Large-Scale Chinese Personalized and Emotional Dialogue Dataset for (cs.CL, 2022)
+    3. [17.243] Understanding of Emotion Perception from Art (cs.CV, 2021)
+    4. [16.185] Rethinking Video-Text Understanding: Retrieval from Counterfactually Augmen (cs.CV, 2024)
+    5. [15.336] AlignCap: Aligning Speech Emotion Captioning to Human Preferences (cs.CL, 2024)
+  Векторний (Pinecone) top-5:
+    1. [0.9426] Multimodal Emotion Classification (cs.CV, 2019)
+    2. [0.9375] Semantic Differentiation in Speech Emotion Recognition: Insights from Descr (cs.CL, 2025)
+    3. [0.9359] Towards Empathetic Human-Robot Interactions (cs.CL, 2016)
+    4. [0.9324] Feeds Don't Tell the Whole Story: Measuring Online-Offline Emotion Alignmen (cs.HC, 2026)
+    5. [0.9299] Understanding of Emotion Perception from Art (cs.CV, 2021)
+  Гібридний RRF (k=60) top-5:
+    1. [RRF 0.03227] BM25 #1, вектор #3 | Towards Empathetic Human-Robot Interactions (cs.CL, 2016)
+    2. [RRF 0.03126] BM25 #3, вектор #5 | Understanding of Emotion Perception from Art (cs.CV, 2021)
+    3. [RRF 0.03105] BM25 #7, вектор #2 | Semantic Differentiation in Speech Emotion Recognition: Insights from Descr (cs.CL, 2025)
+    4. [RRF 0.03033] BM25 #8, вектор #4 | Feeds Don't Tell the Whole Story: Measuring Online-Offline Emotion Alignmen (cs.HC, 2026)
+    5. [RRF 0.01639] BM25 —, вектор #1 | Multimodal Emotion Classification (cs.CV, 2019)
+  У гібридному top-5, але не в top-5 жодного окремого методу: 0
+  Спільних документів у top-10 BM25 і векторного: 4
+  RRF k=1 top-5:
+    1. [RRF 0.7500] BM25 #1, вектор #3 | Towards Empathetic Human-Robot Interactions (cs.CL, 2016)
+    2. [RRF 0.5000] BM25 —, вектор #1 | Multimodal Emotion Classification (cs.CV, 2019)
+    3. [RRF 0.4583] BM25 #7, вектор #2 | Semantic Differentiation in Speech Emotion Recognition: Insights from Descr (cs.CL, 2025)
+    4. [RRF 0.4167] BM25 #3, вектор #5 | Understanding of Emotion Perception from Art (cs.CV, 2021)
+    5. [RRF 0.3333] BM25 #2, вектор — | CPED: A Large-Scale Chinese Personalized and Emotional Dialogue Dataset for (cs.CL, 2022)
+  k=1 vs k=60: однаковий порядок top-5: False, спільних документів: 4/5
+
+====================================================================================================
+Таблиця: кількість релевантних документів у top-5 (критерій релевантності вказано біля запиту)
+  Запит                                                   | BM25 | Вектор | Гібрид
+  BERT fine-tuning                                        | 5/5  | 1/5    | 3/5
+  Yann LeCun convolutional networks                       | 5/5  | 2/5    | 4/5
+  making computers understand human emotions from text    | 4/5  | 5/5    | 5/5

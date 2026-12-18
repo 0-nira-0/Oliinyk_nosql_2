@@ -1,0 +1,158 @@
+====================================================================================================
+1. Семантичний пошук без фільтрів: "teaching machines to recognize objects in pictures"
+  1. [0.9071] Acquiring Grounded Representations of Words with Situated Interactive Instruction
+     cs.AI | 2025 | arXiv:2502.20754
+     We present an approach for acquiring grounded representations of words from mixed-initiative, situated interactions with a human instructor. The work focuses on the acquisition of ...
+  2. [0.9050] Self-Evolving Code-with-Image Reasoning
+     cs.CV | 2026 | arXiv:2608.11292
+     Multimodal models increasingly reach for tools when solving visual tasks (crop, zoom, rotate, brighten), a paradigm known as thinking-with-images. The central challenge is one of p...
+  3. [0.9034] Your Vision-Language Model Can't Even Count to 20: Exposing the Failures of VLMs in Compositional Counting
+     cs.CV | 2025 | arXiv:2510.04401
+     Vision-Language Models (VLMs) have become a central focus of today's AI community, owing to their impressive abilities gained from training on large-scale vision-language data from...
+  4. [0.9006] Reading Is Believing: Revisiting Language Bottleneck Models for Image Classification
+     cs.CV | 2024 | arXiv:2406.15816
+     We revisit language bottleneck models as an approach to ensuring the explainability of deep learning models for image classification. Because of inevitable information loss incurre...
+  5. [0.9005] Benchmarking and Mechanistic Analysis of Vision-Language Models for Cross-Depiction Assembly Instruction Alignment
+     cs.CV | 2026 | arXiv:2604.00913
+     2D assembly diagrams are often abstract and hard to follow, creating a need for intelligent assistants that can monitor progress, detect errors, and provide step-by-step guidance. ...
+  Статей, що проходять фільтр: 10000 | всі результати відповідають фільтру: True | recall@5 відносно точного пошуку: 1.00
+  Розподіл cosine запиту з усіма 10 000 статей: min=0.7216, медіана=0.8248, max=0.9066
+====================================================================================================
+2.0. Той самий запит без фільтра: "reinforcement learning agents that learn a policy from rewards"
+  1. [0.9650] SIBRE: Self Improvement Based REwards for Adaptive Feedback in Reinforcement Learning
+     cs.LG | 2020 | arXiv:2004.09846
+     We propose a generic reward shaping approach for improving the rate of convergence in reinforcement learning (RL), called Self Improvement Based REwards, or SIBRE. The approach is ...
+  2. [0.9640] Shaping Advice in Deep Multi-Agent Reinforcement Learning
+     cs.LG | 2021 | arXiv:2103.15941
+     Multi-agent reinforcement learning involves multiple agents interacting with each other and a shared environment to complete tasks. When rewards provided by the environment are spa...
+  3. [0.9606] How to Choose a Reinforcement-Learning Algorithm
+     cs.LG | 2024 | arXiv:2407.20917
+     The field of reinforcement learning offers a large variety of concepts and methods to tackle sequential decision-making problems. This variety has become so large that choosing an ...
+  4. [0.9591] How RL Agents Behave When Their Actions Are Modified
+     cs.AI | 2021 | arXiv:2102.07716
+     Reinforcement learning in complex environments may require supervision to prevent the agent from attempting dangerous actions. As a result of supervisor intervention, the executed ...
+  5. [0.9590] Experience enrichment based task independent reward model
+     cs.AI | 2017 | arXiv:1705.07460
+     For most reinforcement learning approaches, the learning is performed by maximizing an accumulative reward that is expectedly and manually defined for specific tasks. However, in r...
+  Статей, що проходять фільтр: 10000 | всі результати відповідають фільтру: True | recall@5 відносно точного пошуку: 1.00
+  З них анотацій зі словосполученням 'reinforcement learning': 461
+----------------------------------------------------------------------------------------------------
+2.A. Фільтр A {'year': {'$gte': 2022}, 'category': {'$eq': 'cs.LG'}}
+  1. [0.9606] How to Choose a Reinforcement-Learning Algorithm
+     cs.LG | 2024 | arXiv:2407.20917
+     The field of reinforcement learning offers a large variety of concepts and methods to tackle sequential decision-making problems. This variety has become so large that choosing an ...
+  2. [0.9580] The Blindfolded Controller: Decision Model-Guided Training for Reinforcement Learning
+     cs.LG | 2026 | arXiv:2611.07934
+     Reinforcement learning (RL) provides a framework for continuous improvement through interaction with an environment. However, RL agents struggle against tasks that offer exploratio...
+  3. [0.9543] User-Interactive Offline Reinforcement Learning
+     cs.LG | 2022 | arXiv:2205.10629
+     Offline reinforcement learning algorithms still lack trust in practice due to the risk that the learned policy performs worse than the original policy that generated the dataset or...
+  4. [0.9515] Linear Function Approximation as a Computationally Efficient Method to Solve Classical Reinforcement Learning Challenges
+     cs.LG | 2024 | arXiv:2405.20350
+     Neural Network based approximations of the Value function make up the core of leading Policy Based methods such as Trust Regional Policy Optimization (TRPO) and Proximal Policy Opt...
+  5. [0.9500] TROFI: Trajectory-Ranked Offline Inverse Reinforcement Learning
+     cs.LG | 2025 | arXiv:2506.22008
+     In offline reinforcement learning, agents are trained using only a fixed set of stored transitions derived from a source policy. However, this requires that the dataset be labeled ...
+  Статей, що проходять фільтр: 1207 | всі результати відповідають фільтру: True | recall@5 відносно точного пошуку: 1.00
+  З них анотацій зі словосполученням 'reinforcement learning': 136
+----------------------------------------------------------------------------------------------------
+2.B. Фільтр B {'year': {'$lt': 2015}}
+  1. [0.9348] State Abstraction in MAXQ Hierarchical Reinforcement Learning
+     cs.LG | 1999 | arXiv:cs/9905015
+     Many researchers have explored methods for hierarchical reinforcement learning (RL) with temporal abstractions, in which abstract actions are defined that can perform many primitiv...
+  2. [0.9333] A Function Approximation Approach to Estimation of Policy Gradient for POMDP with Structured Policies
+     cs.LG | 2012 | arXiv:1207.1421
+     We consider the estimation of the policy gradient in partially observable Markov decision processes (POMDP) with a special class of structured policies that are finite-state contro...
+  3. [0.9223] Simple Regret Optimization in Online Planning for Markov Decision Processes
+     cs.AI | 2012 | arXiv:1206.3382
+     We consider online planning in Markov decision processes (MDPs). In online planning, the agent focuses on its current state only, deliberates about the set of possible policies fro...
+  4. [0.9155] Exploiting First-Order Regression in Inductive Policy Selection
+     cs.AI | 2012 | arXiv:1207.4107
+     We consider the problem of computing optimal generalised policies for relational Markov decision processes. We describe an approach combining some of the benefits of purely inducti...
+  5. [0.9147] Optimal Coordinated Planning Amongst Self-Interested Agents with Private State
+     cs.GT | 2012 | arXiv:1206.6820
+     Consider a multi-agent system in a dynamic and uncertain environment. Each agent's local decision problem is modeled as a Markov decision process (MDP) and agents must coordinate o...
+  Статей, що проходять фільтр: 801 | всі результати відповідають фільтру: True | recall@5 відносно точного пошуку: 1.00
+  З них анотацій зі словосполученням 'reinforcement learning': 2
+----------------------------------------------------------------------------------------------------
+2.C. Фільтр C {'year': {'$gte': 2022}, 'category': {'$in': ['cs.AI', 'cs.RO', 'cs.MA']}}
+  1. [0.9553] Agent-Temporal Credit Assignment for Optimal Policy Preservation in Sparse Multi-Agent Reinforcement Learning
+     cs.MA | 2024 | arXiv:2412.14779
+     In multi-agent environments, agents often struggle to learn optimal policies due to sparse or delayed global rewards, particularly in long-horizon tasks where it is challenging to ...
+  2. [0.9513] GOV-REK: Governed Reward Engineering Kernels for Designing Robust Multi-Agent Reinforcement Learning Systems
+     cs.MA | 2024 | arXiv:2404.01131
+     For multi-agent reinforcement learning systems (MARLS), the problem formulation generally involves investing massive reward engineering effort specific to a given problem. However,...
+  3. [0.9498] Learning Agents With Prioritization and Parameter Noise in Continuous State and Action Space
+     cs.AI | 2024 | arXiv:2410.11250
+     Among the many variants of RL, an important class of problems is where the state and action spaces are continuous -- autonomous robots, autonomous vehicles, optimal control are all...
+  4. [0.9465] Logical Specifications-guided Dynamic Task Sampling for Reinforcement Learning Agents
+     cs.AI | 2024 | arXiv:2402.03678
+     Reinforcement Learning (RL) has made significant strides in enabling artificial agents to learn diverse behaviors. However, learning an effective policy often requires a large numb...
+  5. [0.9437] Explaining Reinforcement Learning Agents via Inductive Logic Programming
+     cs.AI | 2026 | arXiv:2607.13655
+     Explainable Reinforcement Learning (XRL) seeks to make Reinforcement Learning (RL) policies more transparent and interpretable, a key requirement in safety-critical and human-centr...
+  Статей, що проходять фільтр: 932 | всі результати відповідають фільтру: True | recall@5 відносно точного пошуку: 1.00
+  З них анотацій зі словосполученням 'reinforcement learning': 113
+----------------------------------------------------------------------------------------------------
+Порівняння видач:
+  без фільтра ∩ A: 1, без фільтра ∩ B: 0, A ∩ B: 0, A ∩ C: 0
+  без фільтра  score top-1 = 0.9650, top-5 = 0.9590, середній = 0.9615, роки: [2017, 2020, 2021, 2021, 2024]
+  A            score top-1 = 0.9606, top-5 = 0.9500, середній = 0.9549, роки: [2022, 2024, 2024, 2025, 2026]
+  B            score top-1 = 0.9348, top-5 = 0.9147, середній = 0.9241, роки: [1999, 2012, 2012, 2012, 2012]
+  C            score top-1 = 0.9553, top-5 = 0.9437, середній = 0.9493, роки: [2024, 2024, 2024, 2024, 2026]
+====================================================================================================
+3. Порівняння метрик на локальних ембеддингах: "detecting fake news on social media"
+  Норми ембеддингів корпусу: min=1.000000, max=1.000000; норма запиту: 1.000000
+
+  cosine (більше = краще):
+    1. cos=0.9535 dot=0.9535 L2=0.3051 | Belittling the Source: Trustworthiness Indicators to Obfuscate Fake News on the Web
+    2. cos=0.9516 dot=0.9516 L2=0.3113 | Studying Fake News Spreading, Polarisation Dynamics, and Manipulation by Bots: a Tale
+    3. cos=0.9441 dot=0.9441 L2=0.3343 | On the Role of Images for Analyzing Claims in Social Media
+    4. cos=0.9425 dot=0.9425 L2=0.3392 | Reputation analysis of news sources in Twitter: Particular case of Spanish presidenti
+    5. cos=0.9354 dot=0.9354 L2=0.3593 | Learning Reporting Dynamics during Breaking News for Rumour Detection in Social Media
+
+  dot product (більше = краще):
+    1. cos=0.9535 dot=0.9535 L2=0.3051 | Belittling the Source: Trustworthiness Indicators to Obfuscate Fake News on the Web
+    2. cos=0.9516 dot=0.9516 L2=0.3113 | Studying Fake News Spreading, Polarisation Dynamics, and Manipulation by Bots: a Tale
+    3. cos=0.9441 dot=0.9441 L2=0.3343 | On the Role of Images for Analyzing Claims in Social Media
+    4. cos=0.9425 dot=0.9425 L2=0.3392 | Reputation analysis of news sources in Twitter: Particular case of Spanish presidenti
+    5. cos=0.9354 dot=0.9354 L2=0.3593 | Learning Reporting Dynamics during Breaking News for Rumour Detection in Social Media
+
+  L2-distance (менше = краще):
+    1. cos=0.9535 dot=0.9535 L2=0.3051 | Belittling the Source: Trustworthiness Indicators to Obfuscate Fake News on the Web
+    2. cos=0.9516 dot=0.9516 L2=0.3113 | Studying Fake News Spreading, Polarisation Dynamics, and Manipulation by Bots: a Tale
+    3. cos=0.9441 dot=0.9441 L2=0.3343 | On the Role of Images for Analyzing Claims in Social Media
+    4. cos=0.9425 dot=0.9425 L2=0.3392 | Reputation analysis of news sources in Twitter: Particular case of Spanish presidenti
+    5. cos=0.9354 dot=0.9354 L2=0.3593 | Learning Reporting Dynamics during Breaking News for Rumour Detection in Social Media
+
+  Однаковий порядок top-5 cosine/dot: True, cosine/L2: True
+  Максимальна різниця |cos - dot| по всьому корпусу: 2.38e-07
+  Перевірка L2^2 = 2 - 2*cos: max |L2^2 - (2 - 2cos)| = 5.66e-07
+  Top-100 за cosine і L2 збігається разом з порядком: True
+  Позицій з 10 000, де порядок cosine і L2 відрізняється: 56 (найменша різниця cosine між сусідами: 0.0e+00, це рівень похибки float32)
+====================================================================================================
+4. Ті самі метрики на НЕнормалізованих ембеддингах (embeddings_raw.npy): "detecting fake news on social media"
+  Норми корпусу: min=21.23, середня=21.72, max=22.16; норма запиту: 21.89
+
+  cosine (спільних з нормалізованим cosine top-5: 5):
+    1. cos=0.9535 dot=456.03 L2=6.67 норма=21.85 | Belittling the Source: Trustworthiness Indicators to Obfuscate Fake Ne
+    2. cos=0.9516 dot=449.94 L2=6.78 норма=21.60 | Studying Fake News Spreading, Polarisation Dynamics, and Manipulation 
+    3. cos=0.9441 dot=451.32 L2=7.31 норма=21.83 | On the Role of Images for Analyzing Claims in Social Media
+    4. cos=0.9425 dot=449.57 L2=7.41 норма=21.79 | Reputation analysis of news sources in Twitter: Particular case of Spa
+    5. cos=0.9354 dot=449.42 L2=7.88 норма=21.94 | Learning Reporting Dynamics during Breaking News for Rumour Detection 
+
+  dot product (спільних з нормалізованим cosine top-5: 5):
+    1. cos=0.9535 dot=456.03 L2=6.67 норма=21.85 | Belittling the Source: Trustworthiness Indicators to Obfuscate Fake Ne
+    2. cos=0.9441 dot=451.32 L2=7.31 норма=21.83 | On the Role of Images for Analyzing Claims in Social Media
+    3. cos=0.9516 dot=449.94 L2=6.78 норма=21.60 | Studying Fake News Spreading, Polarisation Dynamics, and Manipulation 
+    4. cos=0.9425 dot=449.57 L2=7.41 норма=21.79 | Reputation analysis of news sources in Twitter: Particular case of Spa
+    5. cos=0.9354 dot=449.42 L2=7.88 норма=21.94 | Learning Reporting Dynamics during Breaking News for Rumour Detection 
+
+  L2-distance (спільних з нормалізованим cosine top-5: 5):
+    1. cos=0.9535 dot=456.03 L2=6.67 норма=21.85 | Belittling the Source: Trustworthiness Indicators to Obfuscate Fake Ne
+    2. cos=0.9516 dot=449.94 L2=6.78 норма=21.60 | Studying Fake News Spreading, Polarisation Dynamics, and Manipulation 
+    3. cos=0.9441 dot=451.32 L2=7.31 норма=21.83 | On the Role of Images for Analyzing Claims in Social Media
+    4. cos=0.9425 dot=449.57 L2=7.41 норма=21.79 | Reputation analysis of news sources in Twitter: Particular case of Spa
+    5. cos=0.9354 dot=449.42 L2=7.88 норма=21.94 | Learning Reporting Dynamics during Breaking News for Rumour Detection 
+
+  Спільних у top-100 з cosine: dot=92, L2=99

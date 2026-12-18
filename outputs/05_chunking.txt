@@ -1,0 +1,167 @@
+Обрано 30 статей: від 296 до 482 слів в анотації
+Токенів у 'title [SEP] abstract': від 358 до 607; більше 512: 6
+
+Статистика чанків:
+  fixed    : 191 чанків, слів у чанку min/середнє/max = 15/57.7/60, чанків, що закінчуються посеред речення: 157
+  semantic : 208 чанків, слів у чанку min/середнє/max = 15/45.3/153, чанків, що закінчуються посеред речення: 2
+
+Вплив overlap на fixed-size (вікно 60 слів):
+  overlap= 0: 175 чанків, слів у чанках 9414 при 9414 в оригіналі (дублювання x1.00), обрізаних на кінці чанків: 140
+  overlap=10: 191 чанків, слів у чанках 11024 при 9414 в оригіналі (дублювання x1.17), обрізаних на кінці чанків: 157
+  overlap=20: 237 чанків, слів у чанках 13554 при 9414 в оригіналі (дублювання x1.44), обрізаних на кінці чанків: 204
+  overlap=30: 300 чанків, слів у чанках 17514 при 9414 в оригіналі (дублювання x1.86), обрізаних на кінці чанків: 256
+
+Приклад розбиття: "Agent-based simulation of pedestrians' earthquake evacuation; application to Beirut, Lebanon"
+  fixed #0 (60 слів): Most seismic risk assessment methods focus on estimating the damages to the built environment and the conseque ... itative risk assessment studies. In this study, an
+  fixed #1 (60 слів): it in quantitative risk assessment studies. In this study, an interdisciplinary approach simulating pedestrian ... of Beirut, Lebanon. Lebanon is at the heart of the
+  fixed #2 (60 слів): of Beirut, Lebanon. Lebanon is at the heart of the Levant fault system that has generated several Mw>7 earthqu ... bsence of mandatory seismic regulation until 2012,
+  semantic #0 (56 слів): Most seismic risk assessment methods focus on estimating the damages to the built environment and the conseque ... nclude it in quantitative risk assessment studies.
+  semantic #1 (47 слів): In this study, an interdisciplinary approach simulating pedestrians' evacuation during earthquakes at the city ... mulator is applied to the case of Beirut, Lebanon.
+  semantic #2 (36 слів): Lebanon is at the heart of the Levant fault system that has generated several Mw>7 earthquakes, the latest bei ...  highest seismic risk in the Mediterranean region.
+Upsert arxiv-chunks-fixed:   0%|          | 0/2 [00:00<?, ?it/s]Upsert arxiv-chunks-fixed:  50%|█████     | 1/2 [00:02<00:02,  2.19s/it]Upsert arxiv-chunks-fixed: 100%|██████████| 2/2 [00:03<00:00,  1.40s/it]Upsert arxiv-chunks-fixed: 100%|██████████| 2/2 [00:03<00:00,  1.51s/it]
+  arxiv-chunks-fixed: векторів в індексі 191
+Upsert arxiv-chunks-semantic:   0%|          | 0/3 [00:00<?, ?it/s]Upsert arxiv-chunks-semantic:  33%|███▎      | 1/3 [00:02<00:04,  2.25s/it]Upsert arxiv-chunks-semantic:  67%|██████▋   | 2/3 [00:03<00:01,  1.44s/it]Upsert arxiv-chunks-semantic: 100%|██████████| 3/3 [00:03<00:00,  1.04it/s]Upsert arxiv-chunks-semantic: 100%|██████████| 3/3 [00:03<00:00,  1.17s/it]
+  arxiv-chunks-semantic: векторів в індексі 208
+
+====================================================================================================
+Запит: "simulating how crowds evacuate a city after an earthquake" (очікувана стаття містить у назві "earthquake evacuation")
+  --- fixed ---
+  1. [0.9178] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #1
+     it in quantitative risk assessment studies. In this study, an interdisciplinary approach simulating pedestrians' evacuation during earthquakes at the city scale...
+  2. [0.9112] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #7
+     and building vibrational properties [5]. Moreover, the quantity and the footprint of the generated debris around each building are also estimated and included i...
+  3. [0.9058] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #9
+     These results show that the presence of accessible open spaces in a city and their proximity to the residential buildings is a crucial factor for ensuring peopl...
+  4. [0.9028] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #0
+     Most seismic risk assessment methods focus on estimating the damages to the built environment and the consequent socioeconomic losses without fully taking into ...
+  5. [0.9020] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #5
+     spaces but locked gates and other types of anthropogenic barriers often limit their access. To simulate this complex context, pedestrians' evacuation simulation...
+  --- semantic ---
+  1. [0.9323] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #1
+     In this study, an interdisciplinary approach simulating pedestrians' evacuation during earthquakes at the city scale is developed using an agent-based model. Th...
+  2. [0.9308] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #8
+     We simulate how topography, buildings, debris, and access to open spaces, affect individuals' mobility. Two city configurations are implemented: 1. Open spaces ...
+  3. [0.9231] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #5
+     Despite the massive urbanization, there are a few open spaces but locked gates and other types of anthropogenic barriers often limit their access. To simulate t...
+  4. [0.9229] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #9
+     The first simulation results show that while 52% of the population is able to arrive to an open space within 5 minutes after an earthquake, this number is reduc...
+  5. [0.9058] Agent-based simulation of pedestrians' earthquake evacuation; applicat | чанк #10
+     These results show that the presence of accessible open spaces in a city and their proximity to the residential buildings is a crucial factor for ensuring peopl...
+
+====================================================================================================
+Запит: "how fast a rumour reaches every node with push and pull communication" (очікувана стаття містить у назві "rumour spreading")
+  --- fixed ---
+  1. [0.9490] On the push&pull protocol for rumour spreading | чанк #1
+     a random neighbour $y$: if $x$ knows the rumour and $y$ does not, then $x$ tells $y$ the rumour (a push operation), and if $x$ does not know the rumour and $y$ ...
+  2. [0.9442] On the push&pull protocol for rumour spreading | чанк #0
+     The asynchronous push&pull protocol, a randomized distributed algorithm for spreading a rumour in a graph $G$, works as follows. Independent Poisson clocks of r...
+  3. [0.9189] On the push&pull protocol for rumour spreading | чанк #2
+     expected time it takes for all vertices to know the rumour, and the guaranteed spread time of $G$ is the smallest time $t$ such that with probability at least $...
+  4. [0.9154] Rendezvous in Networks in Spite of Delay Faults | чанк #3
+     p < 1), unbounded adver- sarial (the adversary can delay an agent for an arbitrary finite number of consecutive rounds) and bounded adversarial (the adversary c...
+  5. [0.9098] Rendezvous in Networks in Spite of Delay Faults | чанк #1
+     of the other agent. Agents do not know any bound on the size of the network. In each round an agent decides if it remains idle or if it wants to move to one of ...
+  --- semantic ---
+  1. [0.9469] On the push&pull protocol for rumour spreading | чанк #2
+     The average spread time of $G$ is the expected time it takes for all vertices to know the rumour, and the guaranteed spread time of $G$ is the smallest time $t$...
+  2. [0.9455] On the push&pull protocol for rumour spreading | чанк #0
+     The asynchronous push&pull protocol, a randomized distributed algorithm for spreading a rumour in a graph $G$, works as follows. Independent Poisson clocks of r...
+  3. [0.9324] On the push&pull protocol for rumour spreading | чанк #1
+     Whenever the clock of a vertex $x$ rings, it calls a random neighbour $y$: if $x$ knows the rumour and $y$ does not, then $x$ tells $y$ the rumour (a push opera...
+  4. [0.9104] Multi-Winner Election Control via Social Influence | чанк #1
+     Specifically, we consider a political campaign that spreads messages in a social network in support or against a given candidate and the spreading follows a dyn...
+  5. [0.9022] Rendezvous in Networks in Spite of Delay Faults | чанк #0
+     Two mobile agents, starting from different nodes of an unknown network, have to meet at the same node. Agents move in synchronous rounds using a deterministic a...
+
+====================================================================================================
+Запит: "mobile app that helps monitor pregnant women" (очікувана стаття містить у назві "Pregnant Women")
+  --- fixed ---
+  1. [0.9543] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #3
+     for this pregnant woman, and her coordinates (Longitude and Latitude) via GPRS network, then the server will locate the pregnant on Google map and retrieve the ...
+  2. [0.9490] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #0
+     The statistic of World Health Organization shows at one year about 287000 women died most of them during and following pregnancy and childbirth in Africa and so...
+  3. [0.9479] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #4
+     the same time notify the nearest hospital and moreover, the server will send SMS over IP to inform her husband and the hospital doctors. Implement and applied t...
+  4. [0.9419] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #5
+     of proposed system are flexible (open source platform) as well as rapidly (mobile GIS based on Android) achieved locally registration, succoring in emergency ca...
+  5. [0.9393] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #2
+     in server database then find the closest care centre and call her for first review at the selected care centre, the proposed system allowed the pregnant women f...
+  --- semantic ---
+  1. [0.9579] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #3
+     Implement and applied this proposed system of pregnant women shows more effective cost than other systems because it works in economic mode (SMS), and the servi...
+  2. [0.9573] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #1
+     This paper suggests system for serving pregnant women using open source based on Android technology, the proposed system works based on mobile GIS to select clo...
+  3. [0.9469] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #2
+     This information will be used by the server to send succoring to pregnant woman at her location and at the same time notify the nearest hospital and moreover, t...
+  4. [0.9079] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #0
+     The statistic of World Health Organization shows at one year about 287000 women died most of them during and following pregnancy and childbirth in Africa and so...
+  5. [0.8969] Mobile GIS and Open Source Platform Based on Android: Technology for S | чанк #4
+     Index Terms: Build-in GPS; GPRS; Mobile GIS; SoIP; Open Source; Google Maps API ; Android Technology...
+
+====================================================================================================
+Запит: "LLM judge scores change depending on other items evaluated in the same prompt" (очікувана стаття містить у назві "Judged in Company")
+  --- fixed ---
+  1. [0.9341] Judged in Company: In-Context Batching Makes LLM Verdicts Depend on Ot | чанк #0
+     To save cost, practitioners often ask a language model to grade many independent items in one prompt. This assumes that verdicts are separable: that the verdict...
+  2. [0.9286] Judged in Company: In-Context Batching Makes LLM Verdicts Depend on Ot | чанк #5
+     that both the model's own earlier verdicts and the neighbours' texts carry the effect. On the easy task, star ratings, only 2.9-3.9% of decisions change. We rec...
+  3. [0.9176] Judged in Company: In-Context Batching Makes LLM Verdicts Depend on Ot | чанк #1
+     in social-media comments, short-answer grading and review star ratings) and five open-weight models with 4-9B parameters, assigning the same 2,000 items to diff...
+  4. [0.9112] Debate Helps Supervise Unreliable Experts | чанк #1
+     are systematically true and don't just superficially seem true, when the supervisor can't tell the difference between the two on their own? In this work, we sho...
+  5. [0.9064] Judged in Company: In-Context Batching Makes LLM Verdicts Depend on Ot | чанк #2
+     human labels differs from single-item grading only by -0.033 to +0.010; for four models with 14-32B parameters, 6-15% of decisions change, 4.2-9.1 points more. ...
+  --- semantic ---
+  1. [0.9292] Judged in Company: In-Context Batching Makes LLM Verdicts Depend on Ot | чанк #0
+     To save cost, practitioners often ask a language model to grade many independent items in one prompt. This assumes that verdicts are separable: that the verdict...
+  2. [0.9269] Judged in Company: In-Context Batching Makes LLM Verdicts Depend on Ot | чанк #5
+     We recommend grading ambiguous items one per prompt, recovering most of the cost with a cached prefix, and reporting agreement with single-item grading whenever...
+  3. [0.9164] Judged in Company: In-Context Batching Makes LLM Verdicts Depend on Ot | чанк #1
+     Across three judgement tasks (harm in social-media comments, short-answer grading and review star ratings) and five open-weight models with 4-9B parameters, ass...
+  4. [0.9104] Debate Helps Supervise Unreliable Experts | чанк #2
+     In this work, we show that debate between two unreliable experts can help a non-expert judge more reliably identify the truth....
+  5. [0.9054] Debate Helps Supervise Unreliable Experts | чанк #3
+     We collect a dataset of human-written debates on hard reading comprehension questions where the judge has not read the source passage, only ever seeing expert a...
+
+====================================================================================================
+Запит: "detecting hidden malicious Android apps using social network analysis" (очікувана стаття містить у назві "HomDroid")
+  --- fixed ---
+  1. [0.9471] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #0
+     Android has become the most popular mobile operating system. Correspondingly, an increasing number of Android malware has been developed and spread to steal use...
+  2. [0.9462] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #2
+     among benign features. Moreover, some previous work aims to divide the entire app into several parts to discover the malicious part. However, the premise of the...
+  3. [0.9455] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #3
+     this type of malware as Android covert malware and generate the first dataset of covert malware. To detect them, we first conduct static analysis to extract the...
+  4. [0.9361] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #4
+     these graphs are high, the degree of these correlations has a distribution. Based on the observation, we design HomDroid to detect covert malware by analyzing t...
+  5. [0.9316] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #5
+     results on a dataset of 4,840 benign apps and 3,385 covert malicious apps. According to our evaluation results, HomDroid is capable of detecting 96.8% of covert...
+  --- semantic ---
+  1. [0.9494] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #0
+     Android has become the most popular mobile operating system. Correspondingly, an increasing number of Android malware has been developed and spread to steal use...
+  2. [0.9484] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #3
+     However, the premise of these methods to commence app partition is that the connections between the normal part and the malicious part are weak. In this paper, ...
+  3. [0.9399] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #2
+     In this case, the malware may cause false negatives when malware detectors extract features from the entire apps to conduct classification because the malicious...
+  4. [0.9350] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #5
+     We identify the ideal threshold of correlation to distinguish the normal part and the malicious part based on the evaluation results on a dataset of 4,840 benig...
+  5. [0.9271] HomDroid: Detecting Android Covert Malware by Social-Network Homophily | чанк #1
+     The malicious component occupies a small part of the entire code of the application (app for short), and the malicious part is strongly coupled with the benign ...
+
+====================================================================================================
+Підсумок: позиція першого чанка цільової статті, різних статей у top-5, score top-1
+  "simulating how crowds evacuate a city after an earthquake"
+     fixed:    позиція 1, статей 1, top-1 0.9178, top-1 чанк починається з середини речення: True
+     semantic: позиція 1, статей 1, top-1 0.9323, top-1 чанк починається з середини речення: False
+  "how fast a rumour reaches every node with push and pull communication"
+     fixed:    позиція 1, статей 2, top-1 0.9490, top-1 чанк починається з середини речення: True
+     semantic: позиція 1, статей 3, top-1 0.9469, top-1 чанк починається з середини речення: False
+  "mobile app that helps monitor pregnant women"
+     fixed:    позиція 1, статей 1, top-1 0.9543, top-1 чанк починається з середини речення: True
+     semantic: позиція 1, статей 1, top-1 0.9579, top-1 чанк починається з середини речення: False
+  "LLM judge scores change depending on other items evaluated in the same prompt"
+     fixed:    позиція 1, статей 2, top-1 0.9341, top-1 чанк починається з середини речення: False
+     semantic: позиція 1, статей 2, top-1 0.9292, top-1 чанк починається з середини речення: False
+  "detecting hidden malicious Android apps using social network analysis"
+     fixed:    позиція 1, статей 1, top-1 0.9471, top-1 чанк починається з середини речення: False
+     semantic: позиція 1, статей 1, top-1 0.9494, top-1 чанк починається з середини речення: False

@@ -1,0 +1,22 @@
+.venv/lib/python3.12/site-packages/sentence_transformers/evaluation/SentenceEvaluator.py:81: SyntaxWarning: invalid escape sequence '\g'
+  return re.sub(r"([a-z])([A-Z])", "\g<1> \g<2>", class_name)
+.venv/lib/python3.12/site-packages/sentence_transformers/model_card.py:524: SyntaxWarning: invalid escape sequence '\d'
+  if dataset_name and re.match("_dataset_\d+", dataset_name):
+.venv/lib/python3.12/site-packages/sentence_transformers/losses/DenoisingAutoEncoderLoss.py:45: SyntaxWarning: invalid escape sequence '\_'
+  | (damaged\_sentence, original\_sentence) pairs        | none   |
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+Модель: allenai/specter2_base, пристрій: mps:0, pooling: cls, max_seq_length: 512
+Pooling за замовчуванням у sentence-transformers: mean
+Cosine між CLS- і mean-ембеддингом тих самих текстів: 0.8664, 0.9239, 0.8908
+
+Batches: 100%|██████████| 157/157 [06:50<00:00,  2.61s/it]
+Оброблено текстів: 10000
+Розмірність ембеддингів: 768
+Норма першого ембеддингу: 1.000000
+Мінімальна / максимальна норма: 1.000000 / 1.000000
+Збережено в embeddings/embeddings.npy, shape=(10000, 768), dtype=float32
+
+Batches: 100%|██████████| 157/157 [06:14<00:00,  2.39s/it]
+Ненормалізовані ембеддинги: норма min/середня/max = 21.23/21.72/22.16
+Перевірка: max |raw/||raw|| - normalized| = 1.79e-07
+Збережено в embeddings/embeddings_raw.npy
